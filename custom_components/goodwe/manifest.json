@@ -1,11 +1,10 @@
 {
   "domain": "goodwe",
-  "name": "GoodWe Inverter (Hawk)",
-  "codeowners": ["@hawky358"],
+  "name": "GoodWe Inverter",
+  "codeowners": ["@mletenay", "@starkillerOG"],
   "config_flow": true,
   "documentation": "https://www.home-assistant.io/integrations/goodwe",
   "iot_class": "local_polling",
   "loggers": ["goodwe"],
-  "requirements": ["goodwe==0.3.6"],
-  "version": "2024.07.04"
+  "requirements": ["goodwe==0.3.6"]
 }
